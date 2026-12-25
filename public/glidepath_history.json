@@ -101,7 +101,7 @@
   },
   "current_eval": {
     "current_gate_id": "m8",
-    "current_point_id": "2026-12-24T03:00:55.801680Z::5ff9b97187c2",
+    "current_point_id": "2026-12-25T03:00:56.868678Z::296a413a6b26",
     "how_delta": 0.0,
     "how_in_range": true,
     "status": "one_axis_out",
@@ -110,7 +110,7 @@
   },
   "meta": {
     "description": "Historical WHAT/HOW glidepath points with gate corridor targets.",
-    "generated_at": "2026-12-24T03:01:02.024986Z",
+    "generated_at": "2026-12-25T03:01:06.320324Z",
     "schema_version": "1.0.0"
   },
   "points": [
@@ -11899,6 +11899,43 @@
       "point_id": "2026-12-24T03:00:55.801680Z::5ff9b97187c2",
       "version_key": "5ff9b97187c283222c6687a3af3aa4e7b7f1b6e6",
       "version_key_short": "5ff9b97187c2",
+      "what_score": 7.35
+    },
+    {
+      "coverage_how": 1.0,
+      "coverage_what": 1.0,
+      "generated_at": "2026-12-25T03:00:56.868678Z",
+      "how_score": 9.15,
+      "included_kpis": {
+        "how": [
+          "KPI-CONV-01",
+          "KPI-CONV-02",
+          "KPI-CONV-03",
+          "KPI-CONV-04",
+          "KPI-CONV-05",
+          "KPI-CONV-06",
+          "KPI-CONV-07",
+          "KPI-CONV-08",
+          "KPI-CONV-09",
+          "KPI-CONV-10",
+          "KPI-FRESH-01",
+          "KPI-FRESH-02",
+          "KPI-FRESH-03"
+        ],
+        "what": [
+          "KPI-PUB-01",
+          "KPI-PUB-02",
+          "KPI-SCHED-01",
+          "KPI-SCHED-02",
+          "KPI-SCHED-03",
+          "KPI-SCHED-04"
+        ]
+      },
+      "next_gate_date": "2026-05-15",
+      "next_gate_id": "m8",
+      "point_id": "2026-12-25T03:00:56.868678Z::296a413a6b26",
+      "version_key": "296a413a6b26d7ccceb6950a3248d8f04788e701",
+      "version_key_short": "296a413a6b26",
       "what_score": 7.35
     }
   ],
