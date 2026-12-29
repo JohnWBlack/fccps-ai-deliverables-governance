@@ -1,6 +1,6 @@
 {
   "manifest": {
-    "generated_at": "2026-12-28T03:00:56.902232Z",
+    "generated_at": "2026-12-29T03:01:01.636334Z",
     "files": [
       "public_snapshot.json",
       "file_catalog.json",
@@ -17,32 +17,32 @@
       "dashboard_bundle.json"
     ],
     "sha256": {
-      "public_snapshot.json": "75acf88b9151befb50e1da78da7d4b5662fb4360701cdd658bb24fab93e38955",
-      "file_catalog.json": "58d7d1953da63b7ca6771d31845c7995fa21b820257378170de1d87f782591dd",
-      "ref_index.json": "0f30d7fb5067a3a25ecc9f88343e622afd109c5cdc5769a1295f3d30447a7ff0",
-      "quality_report.json": "6ed4de613fa4d56701640053aae2eb86e1516aa0d4ed6a91a414b81fa8eed885",
-      "risk_register.json": "a3b1037528def47a9b1e09c3cec95acc6e394d5c4bf94aa96454c9cb95af5ba5",
-      "kpis.json": "a3b5ef3fb9b69d2a00d7e9810a429ae9c6e053303f7c868592a54cb48d14ae38",
-      "kpi_evidence.json": "061e61fd8aec69e3d24d0653acfa4d345d2d2b35d107b7cdbc949716360bf8c5",
-      "evidence_coverage.json": "1d531d4d8595292a6a4dd99a06e37265229ac233d58ed1b1dfa9415be415b5dd",
+      "public_snapshot.json": "acc6cc4f2443111be419e36c34c317e9a9ab9fc374e4d9067d20c0762d8d15e6",
+      "file_catalog.json": "93d818d21c67190f6c5a79a03cb45288333ad8cbb79f339e20c010e9211bbd87",
+      "ref_index.json": "faa966df674987e79b6d9643b10dbc6bf5565d93bc0cca0725158cb91ab2ab8a",
+      "quality_report.json": "dd95471640664a877a3e6be986c8f7a30a31cfb7eb81c9335222f17f8126355c",
+      "risk_register.json": "056c05ab132c75cab20dd86521cd6c5bbf2901274d9dbcc9a89f4d657dbad416",
+      "kpis.json": "7b8762777cd567ef9c9ba636de41a89690c50a55dbdf1f255d3f1ce9da1e5837",
+      "kpi_evidence.json": "6ef2184e4c7bbecb99aaf934c2516a54209889be69eeee4eaf9fa33eca658810",
+      "evidence_coverage.json": "0ed680e30ad42ce6d47a35e3759b0e12fbdbcb6f9d2e28a042b4b9e743182b9d",
       "evidence_templates.json": "765c600c2004105e066d6a6e07fba3b2576b45bc5237449ba02ad1ed745218fe",
-      "glidepath_history.json": "02d2d6e8ed86877b929f363849c6261df0308d917abafb3e365a402ff019254f",
-      "glidepath_diagnostics.json": "319a8149f35f1ddd1ad7e14ffeb9265e55f1cfd195b52bbde620ba704d78cc6c",
-      "meeting4_readiness.json": "192c679a075aca3c7cfc5aa6fc84e9dd088ecaad44c9831d911ce06abe826415",
-      "dashboard_bundle.json": "22d535594774382de470ca8875199c99f7f828ba2552d615dc7a3486733ba75e"
+      "glidepath_history.json": "8fb6cd2e6d1b81396ec742622a5ad72aa79002d985c82e0277ff94ec17794a14",
+      "glidepath_diagnostics.json": "04463311da2678a94b07966531b3a75bef77640c430120e53d43251a3266a776",
+      "meeting4_readiness.json": "a4e9f7a0c2f5ef5226bb1cfa51da7209a6b0aeccd2ebd7f110bf7507104f4d0e",
+      "dashboard_bundle.json": "1f6f62a47f54d7c9b608ecbaaf7db6b1cbf42a1d349d383a0366442de4c38286"
     }
   },
   "artifacts": {
     "public_snapshot.json": {
       "meta": {
-        "generated_at": "2026-12-28T03:00:49.194341Z",
+        "generated_at": "2026-12-29T03:00:52.475998Z",
         "source_version": "1.1.0",
-        "version_key": "9933fd607181c16f4a29f3aee41cef54818abbb1"
+        "version_key": "9c57d22c18701b022dae4b28e9c449a6463e23ae"
       },
       "metadata": {
-        "generated_at": "2026-12-28T03:00:49.194341Z",
+        "generated_at": "2026-12-29T03:00:52.475998Z",
         "source_version": "1.1.0",
-        "version_key": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+        "version_key": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
         "description": "FCCPS AI Committee public snapshot - derived from Source of Truth"
       },
       "workstreams": [
@@ -838,7 +838,7 @@
     },
     "file_catalog.json": {
       "meta": {
-        "generated_at": "2026-12-28T03:00:55.323785Z",
+        "generated_at": "2026-12-29T03:00:59.908148Z",
         "repo_owner": "JohnWBlack",
         "repo_name": "fccps-ai-deliverables-governance",
         "repo_root_name": "fccps-ai-deliverables-governance",
@@ -1314,8 +1314,8 @@
           "extension": "md",
           "type": "md",
           "size_bytes": 3016,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "governance_docs",
             "category:governance_docs",
@@ -1328,8 +1328,8 @@
           "extension": "md",
           "type": "md",
           "size_bytes": 1310,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "governance_docs",
             "category:governance_docs",
@@ -1342,8 +1342,8 @@
           "extension": "md",
           "type": "md",
           "size_bytes": 1396,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "governance_docs",
             "category:governance_docs",
@@ -1474,8 +1474,8 @@
           "extension": "json",
           "type": "json",
           "size_bytes": 14637,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "public",
             "category:public",
@@ -1488,8 +1488,8 @@
           "extension": "json",
           "type": "json",
           "size_bytes": 366,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "public",
             "category:public",
@@ -1502,8 +1502,8 @@
           "extension": "json",
           "type": "json",
           "size_bytes": 917,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "public",
             "category:public",
@@ -1530,8 +1530,8 @@
           "extension": "json",
           "type": "json",
           "size_bytes": 236753,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "public",
             "category:public",
@@ -1543,9 +1543,9 @@
           "filename": "dashboard_bundle.zip",
           "extension": "zip",
           "type": "zip",
-          "size_bytes": 22258,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "size_bytes": 22264,
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "public",
             "category:public",
@@ -1586,8 +1586,8 @@
           "extension": "json",
           "type": "json",
           "size_bytes": 289170,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "public",
             "category:public",
@@ -1599,9 +1599,9 @@
           "filename": "full_export.json",
           "extension": "json",
           "type": "json",
-          "size_bytes": 1448599,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "size_bytes": 1449723,
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "public",
             "category:public",
@@ -1613,9 +1613,9 @@
           "filename": "full_export.zip",
           "extension": "zip",
           "type": "zip",
-          "size_bytes": 159563,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "size_bytes": 159630,
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "public",
             "category:public",
@@ -1628,8 +1628,8 @@
           "extension": "json",
           "type": "json",
           "size_bytes": 58328,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "public",
             "category:public",
@@ -1641,9 +1641,9 @@
           "filename": "glidepath_history.json",
           "extension": "json",
           "type": "json",
-          "size_bytes": 317838,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "size_bytes": 318814,
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "public",
             "category:public",
@@ -1656,8 +1656,8 @@
           "extension": "json",
           "type": "json",
           "size_bytes": 148554,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "public",
             "category:public",
@@ -1670,8 +1670,8 @@
           "extension": "json",
           "type": "json",
           "size_bytes": 137280,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "public",
             "category:public",
@@ -1684,8 +1684,8 @@
           "extension": "json",
           "type": "json",
           "size_bytes": 10545,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "public",
             "category:public",
@@ -9372,8 +9372,8 @@
           "extension": "json",
           "type": "json",
           "size_bytes": 26652,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "public",
             "category:public",
@@ -9386,8 +9386,8 @@
           "extension": "json",
           "type": "json",
           "size_bytes": 1963,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "public",
             "category:public",
@@ -9400,8 +9400,8 @@
           "extension": "json",
           "type": "json",
           "size_bytes": 16989,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "public",
             "category:public",
@@ -9414,8 +9414,8 @@
           "extension": "json",
           "type": "json",
           "size_bytes": 13427,
-          "last_modified_iso": "2026-12-27T03:01:21Z",
-          "last_commit_sha": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
+          "last_commit_sha": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "tags": [
             "public",
             "category:public",
@@ -10016,7 +10016,7 @@
     },
     "ref_index.json": {
       "meta": {
-        "generated_at": "2026-12-28T03:00:55.466522Z",
+        "generated_at": "2026-12-29T03:01:00.085646Z",
         "scanned_files_count": 25,
         "skipped_files_count": 5,
         "note_if_docx_skipped": "docx parsing skipped in v1; markdown corpus only",
@@ -10494,7 +10494,7 @@
         {
           "doc_path": "governance_docs/FCCPS_AIAC_Deliverables_Index.md",
           "doc_type": "md",
-          "last_modified_iso": "2026-12-27T03:01:21Z",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
           "extracted": {
             "principle_ids": [],
             "risk_ids": [],
@@ -10533,7 +10533,7 @@
         {
           "doc_path": "governance_docs/FCCPS_AIAC_Master_Timeline_Workstream_Aligned.md",
           "doc_type": "md",
-          "last_modified_iso": "2026-12-27T03:01:21Z",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
           "extracted": {
             "principle_ids": [],
             "risk_ids": [],
@@ -10562,7 +10562,7 @@
         {
           "doc_path": "governance_docs/FCCPS_AIAC_Workstreams_Registry.md",
           "doc_type": "md",
-          "last_modified_iso": "2026-12-27T03:01:21Z",
+          "last_modified_iso": "2026-12-28T03:00:59Z",
           "extracted": {
             "principle_ids": [],
             "risk_ids": [],
@@ -10683,7 +10683,7 @@
     },
     "quality_report.json": {
       "meta": {
-        "generated_at": "2026-12-28T03:00:55.570598Z",
+        "generated_at": "2026-12-29T03:01:00.207123Z",
         "sources": [
           "sor/workstreams.yml",
           "sor/timeline.yml",
@@ -10772,7 +10772,7 @@
     "risk_register.json": {
       "meta": {
         "deliverables_sor_last_updated": "2026-04-27",
-        "generated_at": "2026-12-28T03:00:55.689957Z",
+        "generated_at": "2026-12-29T03:01:00.342042Z",
         "risk_sor_last_updated": "2026-03-03",
         "risk_sor_version": "1.0.0",
         "schema_version": "1.0.0",
@@ -11334,7 +11334,7 @@
           "category": "schedule",
           "description": "Count and severity of overdue deliverables.",
           "details": {
-            "max_days_overdue": 241,
+            "max_days_overdue": 242,
             "overdue_count": 2,
             "retrospective_anchor_deliverables": [
               "D-IPC-1",
@@ -14403,8 +14403,8 @@
           "category": "freshness",
           "description": "Recency profile for governance_docs and project_files updates, with retrospective board-ready publication credit.",
           "details": {
-            "oldest_age_days": 308,
-            "p75_age_days": 307,
+            "oldest_age_days": 309,
+            "p75_age_days": 308,
             "retrospective_anchor_deliverables": [
               "D-IPC-1",
               "near_final_package",
@@ -14792,7 +14792,7 @@
         }
       ],
       "meta": {
-        "generated_at": "2026-12-28T03:00:56.700090Z",
+        "generated_at": "2026-12-29T03:01:01.490526Z",
         "schema_version": "0.2",
         "timezone": "America/New_York"
       },
@@ -18311,11 +18311,11 @@
       },
       "meta": {
         "description": "Expanded evidence payload keyed by KPI id.",
-        "generated_at": "2026-12-28T03:00:56.700113Z"
+        "generated_at": "2026-12-29T03:01:01.490553Z"
       }
     },
     "evidence_coverage.json": {
-      "generated_at": "2026-12-28T03:00:56.700090Z",
+      "generated_at": "2026-12-29T03:01:01.490526Z",
       "kpi": {
         "KPI-CONV-04": {
           "deliverables_missing_evidence": [
@@ -18778,7 +18778,7 @@
         }
       },
       "templates_version": "evidence_templates_v1",
-      "version_key": "87f7877923a1"
+      "version_key": "9723d0489b94"
     },
     "evidence_templates.json": {
       "generated_at": "2026-03-04T00:00:00Z",
@@ -18913,7 +18913,7 @@
       },
       "current_eval": {
         "current_gate_id": "m8",
-        "current_point_id": "2026-12-27T03:01:12.657415Z::9537f1657183",
+        "current_point_id": "2026-12-28T03:00:49.194341Z::9933fd607181",
         "how_delta": 0.0,
         "how_in_range": true,
         "status": "one_axis_out",
@@ -18922,7 +18922,7 @@
       },
       "meta": {
         "description": "Historical WHAT/HOW glidepath points with gate corridor targets.",
-        "generated_at": "2026-12-27T03:01:19.679836Z",
+        "generated_at": "2026-12-28T03:00:56.994356Z",
         "schema_version": "1.0.0"
       },
       "points": [
@@ -30823,6 +30823,43 @@
           "version_key": "9537f165718304fa058133f285b265b598ee2eb0",
           "version_key_short": "9537f1657183",
           "what_score": 7.35
+        },
+        {
+          "coverage_how": 1.0,
+          "coverage_what": 1.0,
+          "generated_at": "2026-12-28T03:00:49.194341Z",
+          "how_score": 9.15,
+          "included_kpis": {
+            "how": [
+              "KPI-CONV-01",
+              "KPI-CONV-02",
+              "KPI-CONV-03",
+              "KPI-CONV-04",
+              "KPI-CONV-05",
+              "KPI-CONV-06",
+              "KPI-CONV-07",
+              "KPI-CONV-08",
+              "KPI-CONV-09",
+              "KPI-CONV-10",
+              "KPI-FRESH-01",
+              "KPI-FRESH-02",
+              "KPI-FRESH-03"
+            ],
+            "what": [
+              "KPI-PUB-01",
+              "KPI-PUB-02",
+              "KPI-SCHED-01",
+              "KPI-SCHED-02",
+              "KPI-SCHED-03",
+              "KPI-SCHED-04"
+            ]
+          },
+          "next_gate_date": "2026-05-15",
+          "next_gate_id": "m8",
+          "point_id": "2026-12-28T03:00:49.194341Z::9933fd607181",
+          "version_key": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "version_key_short": "9933fd607181",
+          "what_score": 7.35
         }
       ],
       "weights": {
@@ -30965,7 +31002,7 @@
           "workstream": "WS-POL"
         }
       ],
-      "generated_at": "2026-12-27T03:01:19.723323Z",
+      "generated_at": "2026-12-28T03:00:57.044516Z",
       "how_drivers_top": [
         {
           "evidence_count": 0,
@@ -31746,7 +31783,7 @@
           }
         ]
       },
-      "version_key": "9537f165718304fa058133f285b265b598ee2eb0",
+      "version_key": "9933fd607181c16f4a29f3aee41cef54818abbb1",
       "what_blockers_top": [
         {
           "evidence_count": 2,
@@ -31804,7 +31841,7 @@
     },
     "meeting4_readiness.json": {
       "meta": {
-        "generated_at": "2026-12-28T03:00:56.895126Z",
+        "generated_at": "2026-12-29T03:01:01.628048Z",
         "source": [
           "public/kpis.json",
           "public/ref_index.json",
@@ -32253,19 +32290,19 @@
     },
     "dashboard_bundle.json": {
       "meta": {
-        "generated_at": "2026-12-28T03:00:56.895563Z",
-        "snapshot_version_key": "9933fd607181c16f4a29f3aee41cef54818abbb1"
+        "generated_at": "2026-12-29T03:01:01.628674Z",
+        "snapshot_version_key": "9c57d22c18701b022dae4b28e9c449a6463e23ae"
       },
       "snapshot": {
         "meta": {
-          "generated_at": "2026-12-28T03:00:49.194341Z",
+          "generated_at": "2026-12-29T03:00:52.475998Z",
           "source_version": "1.1.0",
-          "version_key": "9933fd607181c16f4a29f3aee41cef54818abbb1"
+          "version_key": "9c57d22c18701b022dae4b28e9c449a6463e23ae"
         },
         "metadata": {
-          "generated_at": "2026-12-28T03:00:49.194341Z",
+          "generated_at": "2026-12-29T03:00:52.475998Z",
           "source_version": "1.1.0",
-          "version_key": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+          "version_key": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
           "description": "FCCPS AI Committee public snapshot - derived from Source of Truth"
         },
         "workstreams": [
@@ -33165,7 +33202,7 @@
             "category": "schedule",
             "description": "Count and severity of overdue deliverables.",
             "details": {
-              "max_days_overdue": 241,
+              "max_days_overdue": 242,
               "overdue_count": 2,
               "retrospective_anchor_deliverables": [
                 "D-IPC-1",
@@ -36234,8 +36271,8 @@
             "category": "freshness",
             "description": "Recency profile for governance_docs and project_files updates, with retrospective board-ready publication credit.",
             "details": {
-              "oldest_age_days": 308,
-              "p75_age_days": 307,
+              "oldest_age_days": 309,
+              "p75_age_days": 308,
               "retrospective_anchor_deliverables": [
                 "D-IPC-1",
                 "near_final_package",
@@ -36623,7 +36660,7 @@
           }
         ],
         "meta": {
-          "generated_at": "2026-12-28T03:00:56.700090Z",
+          "generated_at": "2026-12-29T03:01:01.490526Z",
           "schema_version": "0.2",
           "timezone": "America/New_York"
         },
@@ -36667,7 +36704,7 @@
         }
       },
       "evidence_coverage": {
-        "generated_at": "2026-12-28T03:00:56.700090Z",
+        "generated_at": "2026-12-29T03:01:01.490526Z",
         "kpi": {
           "KPI-CONV-04": {
             "deliverables_missing_evidence": [
@@ -37130,7 +37167,7 @@
           }
         },
         "templates_version": "evidence_templates_v1",
-        "version_key": "87f7877923a1"
+        "version_key": "9723d0489b94"
       },
       "evidence_templates": {
         "generated_at": "2026-03-04T00:00:00Z",
@@ -37164,7 +37201,7 @@
       },
       "quality_report": {
         "meta": {
-          "generated_at": "2026-12-28T03:00:55.570598Z",
+          "generated_at": "2026-12-29T03:01:00.207123Z",
           "sources": [
             "sor/workstreams.yml",
             "sor/timeline.yml",
@@ -37253,7 +37290,7 @@
       "risk_register": {
         "meta": {
           "deliverables_sor_last_updated": "2026-04-27",
-          "generated_at": "2026-12-28T03:00:55.689957Z",
+          "generated_at": "2026-12-29T03:01:00.342042Z",
           "risk_sor_last_updated": "2026-03-03",
           "risk_sor_version": "1.0.0",
           "schema_version": "1.0.0",
@@ -37711,7 +37748,7 @@
       },
       "ref_index": {
         "meta": {
-          "generated_at": "2026-12-28T03:00:55.466522Z",
+          "generated_at": "2026-12-29T03:01:00.085646Z",
           "scanned_files_count": 25,
           "skipped_files_count": 5,
           "note_if_docx_skipped": "docx parsing skipped in v1; markdown corpus only",
@@ -38189,7 +38226,7 @@
           {
             "doc_path": "governance_docs/FCCPS_AIAC_Deliverables_Index.md",
             "doc_type": "md",
-            "last_modified_iso": "2026-12-27T03:01:21Z",
+            "last_modified_iso": "2026-12-28T03:00:59Z",
             "extracted": {
               "principle_ids": [],
               "risk_ids": [],
@@ -38228,7 +38265,7 @@
           {
             "doc_path": "governance_docs/FCCPS_AIAC_Master_Timeline_Workstream_Aligned.md",
             "doc_type": "md",
-            "last_modified_iso": "2026-12-27T03:01:21Z",
+            "last_modified_iso": "2026-12-28T03:00:59Z",
             "extracted": {
               "principle_ids": [],
               "risk_ids": [],
@@ -38257,7 +38294,7 @@
           {
             "doc_path": "governance_docs/FCCPS_AIAC_Workstreams_Registry.md",
             "doc_type": "md",
-            "last_modified_iso": "2026-12-27T03:01:21Z",
+            "last_modified_iso": "2026-12-28T03:00:59Z",
             "extracted": {
               "principle_ids": [],
               "risk_ids": [],
@@ -38378,7 +38415,7 @@
       },
       "meeting4_readiness": {
         "meta": {
-          "generated_at": "2026-12-28T03:00:56.895126Z",
+          "generated_at": "2026-12-29T03:01:01.628048Z",
           "source": [
             "public/kpis.json",
             "public/ref_index.json",
@@ -38880,7 +38917,7 @@
                 }
               ]
             },
-            "expires_at": "2027-01-18T03:00:56.844625Z",
+            "expires_at": "2027-01-19T03:01:01.572131Z",
             "id": "ac_top_risk_kpis",
             "summary": "Prioritized KPI set for next-cycle intervention planning.",
             "title": "Action memory: prioritize red/yellow KPI drivers"
@@ -38948,7 +38985,7 @@
               ],
               "recommended_review_mode": "guided_review"
             },
-            "expires_at": "2027-01-11T03:00:56.844631Z",
+            "expires_at": "2027-01-12T03:01:01.572140Z",
             "id": "ac_supporting_linkage_candidates",
             "summary": "Candidate deliverable/source link updates from cognitive control report for human review.",
             "title": "Action memory: supporting evidence linkage candidates"
@@ -38963,7 +39000,7 @@
               }
             ],
             "confidence": 1.0,
-            "derived_from_version_key": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+            "derived_from_version_key": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
             "details": {
               "deliverable_total": 18,
               "status_counts": {
@@ -38972,7 +39009,7 @@
                 "not_started": 1
               }
             },
-            "expires_at": "2027-01-27T03:00:56.844220Z",
+            "expires_at": "2027-01-28T03:01:01.571646Z",
             "id": "ep_status_distribution",
             "summary": "Current distribution of public deliverable statuses in the deterministic snapshot.",
             "title": "Deliverable status distribution"
@@ -38985,7 +39022,7 @@
               }
             ],
             "confidence": 1.0,
-            "derived_from_version_key": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+            "derived_from_version_key": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
             "details": {
               "latest_change_log_entries": [
                 {
@@ -39038,7 +39075,7 @@
                 }
               ]
             },
-            "expires_at": "2027-01-27T03:00:56.844245Z",
+            "expires_at": "2027-01-28T03:01:01.571684Z",
             "id": "ep_recent_changes",
             "summary": "Recent change_log entries from the authoritative snapshot.",
             "title": "Recent decision/change log activity"
@@ -39053,7 +39090,7 @@
               }
             ],
             "confidence": 1.0,
-            "derived_from_version_key": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+            "derived_from_version_key": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
             "details": {
               "count": 2,
               "items": [
@@ -39071,7 +39108,7 @@
                 }
               ]
             },
-            "expires_at": "2027-02-11T03:00:56.844604Z",
+            "expires_at": "2027-02-12T03:01:01.572102Z",
             "id": "ol_missing_public_links",
             "summary": "In-progress or not-started deliverables that do not yet have public_url linkage.",
             "title": "Open loop: deliverables without public source links"
@@ -39084,7 +39121,7 @@
               }
             ],
             "confidence": 1.0,
-            "derived_from_version_key": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+            "derived_from_version_key": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
             "details": {
               "issue_count": 2,
               "issues": [
@@ -39130,7 +39167,7 @@
                 }
               ]
             },
-            "expires_at": "2027-01-27T03:00:56.844610Z",
+            "expires_at": "2027-01-28T03:01:01.572110Z",
             "id": "ol_quality_flags",
             "summary": "Outstanding quality issues reported by deterministic quality checks.",
             "title": "Open loop: quality check flags"
@@ -39145,7 +39182,7 @@
               }
             ],
             "confidence": 0.98,
-            "derived_from_version_key": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+            "derived_from_version_key": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
             "details": {
               "top_principles": [
                 {
@@ -39216,7 +39253,7 @@
                 }
               ]
             },
-            "expires_at": "2027-06-26T03:00:56.844282Z",
+            "expires_at": "2027-06-27T03:01:01.571728Z",
             "id": "th_principle_risk_fanout",
             "summary": "Most frequently referenced principles and risks across deliverables.",
             "title": "Principle/risk linkage fanout"
@@ -39229,7 +39266,7 @@
               }
             ],
             "confidence": 0.9,
-            "derived_from_version_key": "9933fd607181c16f4a29f3aee41cef54818abbb1",
+            "derived_from_version_key": "9c57d22c18701b022dae4b28e9c449a6463e23ae",
             "details": {
               "indexed_docs": 25,
               "top_decisions": [
@@ -39263,7 +39300,7 @@
                 }
               ]
             },
-            "expires_at": "2027-04-27T03:00:56.844585Z",
+            "expires_at": "2027-04-28T03:01:01.572080Z",
             "id": "th_decision_density",
             "summary": "Decision IDs most frequently extracted from indexed public documents.",
             "title": "Decision reference density"
@@ -39273,7 +39310,7 @@
       "meta": {
         "advisory": true,
         "authoritative": false,
-        "generated_at": "2026-12-28T03:00:56.844651Z",
+        "generated_at": "2026-12-29T03:01:01.572156Z",
         "policy": {
           "conflict_rule": "SoR and deterministic KPIs always override memory statements.",
           "deterministic_artifacts_authoritative": true,
@@ -39282,7 +39319,7 @@
         },
         "producer": "fccps-memory-poc",
         "transform_version": "0.1.0",
-        "version_key": "9933fd607181c16f4a29f3aee41cef54818abbb1"
+        "version_key": "9c57d22c18701b022dae4b28e9c449a6463e23ae"
       }
     },
     "advisory_memory_index.json": {
@@ -39320,18 +39357,18 @@
       "meta": {
         "advisory": true,
         "authoritative": false,
-        "generated_at": "2026-12-28T03:00:56.844651Z",
+        "generated_at": "2026-12-29T03:01:01.572156Z",
         "transform_version": "0.1.0",
-        "version_key": "9933fd607181c16f4a29f3aee41cef54818abbb1"
+        "version_key": "9c57d22c18701b022dae4b28e9c449a6463e23ae"
       }
     },
     "advisory_memory_audit.json": {
       "meta": {
         "advisory": true,
         "authoritative": false,
-        "generated_at": "2026-12-28T03:00:56.844651Z",
+        "generated_at": "2026-12-29T03:01:01.572156Z",
         "transform_version": "0.1.0",
-        "version_key": "9933fd607181c16f4a29f3aee41cef54818abbb1"
+        "version_key": "9c57d22c18701b022dae4b28e9c449a6463e23ae"
       },
       "quality": {
         "citation_path_count": 5,
