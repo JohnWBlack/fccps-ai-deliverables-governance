@@ -43,7 +43,7 @@
             }
           ]
         },
-        "expires_at": "2027-01-22T03:01:01.601110Z",
+        "expires_at": "2027-01-23T03:01:05.716439Z",
         "id": "ac_top_risk_kpis",
         "summary": "Prioritized KPI set for next-cycle intervention planning.",
         "title": "Action memory: prioritize red/yellow KPI drivers"
@@ -111,7 +111,7 @@
           ],
           "recommended_review_mode": "guided_review"
         },
-        "expires_at": "2027-01-15T03:01:01.601115Z",
+        "expires_at": "2027-01-16T03:01:05.716449Z",
         "id": "ac_supporting_linkage_candidates",
         "summary": "Candidate deliverable/source link updates from cognitive control report for human review.",
         "title": "Action memory: supporting evidence linkage candidates"
@@ -126,7 +126,7 @@
           }
         ],
         "confidence": 1.0,
-        "derived_from_version_key": "138508d3201737161f6b2d788171196b3c55598d",
+        "derived_from_version_key": "7f96b21836649a1fd2df8f67f7f5e54246e0bfcf",
         "details": {
           "deliverable_total": 18,
           "status_counts": {
@@ -135,7 +135,7 @@
             "not_started": 1
           }
         },
-        "expires_at": "2027-01-31T03:01:01.600705Z",
+        "expires_at": "2027-02-01T03:01:05.715920Z",
         "id": "ep_status_distribution",
         "summary": "Current distribution of public deliverable statuses in the deterministic snapshot.",
         "title": "Deliverable status distribution"
@@ -148,7 +148,7 @@
           }
         ],
         "confidence": 1.0,
-        "derived_from_version_key": "138508d3201737161f6b2d788171196b3c55598d",
+        "derived_from_version_key": "7f96b21836649a1fd2df8f67f7f5e54246e0bfcf",
         "details": {
           "latest_change_log_entries": [
             {
@@ -201,7 +201,7 @@
             }
           ]
         },
-        "expires_at": "2027-01-31T03:01:01.600734Z",
+        "expires_at": "2027-02-01T03:01:05.715950Z",
         "id": "ep_recent_changes",
         "summary": "Recent change_log entries from the authoritative snapshot.",
         "title": "Recent decision/change log activity"
@@ -216,7 +216,7 @@
           }
         ],
         "confidence": 1.0,
-        "derived_from_version_key": "138508d3201737161f6b2d788171196b3c55598d",
+        "derived_from_version_key": "7f96b21836649a1fd2df8f67f7f5e54246e0bfcf",
         "details": {
           "count": 2,
           "items": [
@@ -234,7 +234,7 @@
             }
           ]
         },
-        "expires_at": "2027-02-15T03:01:01.601089Z",
+        "expires_at": "2027-02-16T03:01:05.716410Z",
         "id": "ol_missing_public_links",
         "summary": "In-progress or not-started deliverables that do not yet have public_url linkage.",
         "title": "Open loop: deliverables without public source links"
@@ -247,7 +247,7 @@
           }
         ],
         "confidence": 1.0,
-        "derived_from_version_key": "138508d3201737161f6b2d788171196b3c55598d",
+        "derived_from_version_key": "7f96b21836649a1fd2df8f67f7f5e54246e0bfcf",
         "details": {
           "issue_count": 2,
           "issues": [
@@ -293,7 +293,7 @@
             }
           ]
         },
-        "expires_at": "2027-01-31T03:01:01.601093Z",
+        "expires_at": "2027-02-01T03:01:05.716419Z",
         "id": "ol_quality_flags",
         "summary": "Outstanding quality issues reported by deterministic quality checks.",
         "title": "Open loop: quality check flags"
@@ -308,7 +308,7 @@
           }
         ],
         "confidence": 0.98,
-        "derived_from_version_key": "138508d3201737161f6b2d788171196b3c55598d",
+        "derived_from_version_key": "7f96b21836649a1fd2df8f67f7f5e54246e0bfcf",
         "details": {
           "top_principles": [
             {
@@ -379,7 +379,7 @@
             }
           ]
         },
-        "expires_at": "2027-06-30T03:01:01.600767Z",
+        "expires_at": "2027-07-01T03:01:05.715996Z",
         "id": "th_principle_risk_fanout",
         "summary": "Most frequently referenced principles and risks across deliverables.",
         "title": "Principle/risk linkage fanout"
@@ -392,7 +392,7 @@
           }
         ],
         "confidence": 0.9,
-        "derived_from_version_key": "138508d3201737161f6b2d788171196b3c55598d",
+        "derived_from_version_key": "7f96b21836649a1fd2df8f67f7f5e54246e0bfcf",
         "details": {
           "indexed_docs": 25,
           "top_decisions": [
@@ -426,7 +426,7 @@
             }
           ]
         },
-        "expires_at": "2027-05-01T03:01:01.601073Z",
+        "expires_at": "2027-05-02T03:01:05.716386Z",
         "id": "th_decision_density",
         "summary": "Decision IDs most frequently extracted from indexed public documents.",
         "title": "Decision reference density"
@@ -436,7 +436,7 @@
   "meta": {
     "advisory": true,
     "authoritative": false,
-    "generated_at": "2027-01-01T03:01:01.601128Z",
+    "generated_at": "2027-01-02T03:01:05.716466Z",
     "policy": {
       "conflict_rule": "SoR and deterministic KPIs always override memory statements.",
       "deterministic_artifacts_authoritative": true,
@@ -445,6 +445,6 @@
     },
     "producer": "fccps-memory-poc",
     "transform_version": "0.1.0",
-    "version_key": "138508d3201737161f6b2d788171196b3c55598d"
+    "version_key": "7f96b21836649a1fd2df8f67f7f5e54246e0bfcf"
   }
 }

@@ -104,7 +104,7 @@
       "category": "schedule",
       "description": "Count and severity of overdue deliverables.",
       "details": {
-        "max_days_overdue": 245,
+        "max_days_overdue": 246,
         "overdue_count": 2,
         "retrospective_anchor_deliverables": [
           "D-IPC-1",
@@ -3173,8 +3173,8 @@
       "category": "freshness",
       "description": "Recency profile for governance_docs and project_files updates, with retrospective board-ready publication credit.",
       "details": {
-        "oldest_age_days": 312,
-        "p75_age_days": 311,
+        "oldest_age_days": 313,
+        "p75_age_days": 312,
         "retrospective_anchor_deliverables": [
           "D-IPC-1",
           "near_final_package",
@@ -3562,7 +3562,7 @@
     }
   ],
   "meta": {
-    "generated_at": "2027-01-01T03:01:01.537665Z",
+    "generated_at": "2027-01-02T03:01:05.595135Z",
     "schema_version": "0.2",
     "timezone": "America/New_York"
   },
